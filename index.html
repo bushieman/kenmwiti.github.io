@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+   <html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <!--=============== FAVICON ===============-->
+      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+      <!--=============== REMIXICONS ===============-->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="">
+
+      <!--=============== CSS ===============-->
+      <link rel="stylesheet" href="assets/css/styles.css">
+      
+      <!--=============== Swiper CSS ===============-->
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+      <link rel="preload" href="UncutSans-Rg.woff2" as="font" type="font/woff2" crossorigin>
+
+      <title>Ken's Portfolio</title>
+
+      <!--=============== CUSTOM FONTS ===============-->
+      <link rel="preload" href="assets/fonts/CircularSpotifyText-Book.woff2" as="font" type="font/woff2" crossorigin>
+
+      <!--=============== Scroll Reveal JS ===============-->
+<script src="assets/js/scrollreveal.min.js"></script>
+   </head>
+   <body>
+      <!--==================== MAIN ====================-->
+      <main class="main">
+         <!--==================== HOME ====================-->
+         
+         <nav class="nav container">
+            <a href="#" class="nav__logo">
+               <span class="nav__logo-name">Eng. Ken Mwiti</span>
+            </a>
+            
+            <div class="nav__menu" id="nav-menu">
+               <span class="nav__title">Menu</span>
+               <h3 class="nav__name">Ken</h3>
+               <ul class="nav__list">
+                  <li class="nav__item">
+                     <a href="#projects" class="nav__link">Projects</a>
+                  </li>
+               </ul>
+
+               <!-- Close button -->
+               <div class="nav__close" id="nav-close">
+                  <i class="ri-close-line"></i>
+               </div>
+            </div>
+            
+            <div class="nav__buttons">
+               
+               <!-- Theme button -->
+               <i class="ri-moon-line change-theme" id="theme-button"></i>
+               
+               <!-- Toggle button -->
+               <div class="nav__toggle" id="nav-toggle">
+                  <i class="ri-menu-4-line"></i>
+               </div>    
+            </div>
+         </nav>
+         
+         <section class="about section" id="about">
+
+            <div class="about__container container grid">
+               <h2 class="section__title-1">
+                   <span>About Me.</span>
+               </h2>
+
+               <div class="about__perfil">
+                  <div class="about__image">
+                     <img src="assets/img/mech wallpaper.png" alt="image" class="about__img">
+                     <!-- <div class="about__shadow"></div> -->
+                     <div class="geometric-box"></div>
+                     <div class="about__box"></div>
+                  </div>
+               </div>
+
+               <div class="about__info">
+                  <p class="about__description">
+                     An <b class="professional__title">Agricultural Engineer</b> under reference number:<b> EBK/2025/B27353/026940</b> with 5 years of experience in <b>ML & AI</b>. I am currently building innovative solutions in agriculture with AI.
+                  </p>
+
+                  <ul class="about__list">
+                     <li class="about__item">
+                        <b>My Skills Are:</b>
+                           HTML, CSS, JavaScript, 
+                           React, Git & GitHub, Bootstrap, Flutter & 
+                           Figma.
+                     </li>
+                  </ul>
+                     <img src="assets/img/random-lines.svg" alt="" class="about__line">
+
+
+                  <div class="about__buttons">
+                     <div class="button" id="contact-button">
+                        <i class="ri-send-plane-line"></i> Contact Me
+                     </div>
+
+                     <a href="https://www.linkedin.com/in/ken-mwiti-439640316/" target="_blank" class="button__ghost">
+                        <i class="ri-linkedin-box-line"></i>
+                     </a>
+                     <a href="https://www.linkedin.com/in/ken-mwiti-439640316/" target="_blank" class="button__ghost">
+                        <i class="ri-whatsapp-line"></i>
+                     </a>
+                  </div>
+               </div>
+            </div>
+         </section>
+         
+      
+         <!--==================== PROJECTS ====================-->
+         <!-- <section class="projects section" id="projects">
+            <div class="projects__centering__div">
+            <h2 class="section__title-1">
+               <span>My Projects.</span>
+            </h2>
+
+            <div class="projects__container container grid">
+
+               <div class="card-list">
+	<article class="card">
+	<figure class="card-image">
+		<img src="assets/img/esoko.png" alt="An orange painted blue, cut in half laying on a blue background" />
+	</figure>
+	<div class="card-header">
+		<a href="#">eSoko Farming eCommerce Site</a>
+		<button class="icon-button">
+         <a href="#" class="external-link">
+            <i class="ri-arrow-right-up-line"></i>
+         </a>
+
+		</button>
+	</div>
+	<div class="card-footer">
+		<div class="card-meta card-meta--views">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" id="EyeOpen">
+				<path d="M21.257 10.962c.474.62.474 1.457 0 2.076C19.764 14.987 16.182 19 12 19c-4.182 0-7.764-4.013-9.257-5.962a1.692 1.692 0 0 1 0-2.076C4.236 9.013 7.818 5 12 5c4.182 0 7.764 4.013 9.257 5.962z" />
+				<circle cx="12" cy="12" r="3" />
+			</svg>
+         2,456
+		</div>
+      
+		<div class="card-meta card-meta--date">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" id="Calendar">
+				<rect x="2" y="4" width="20" height="18" rx="4" />
+				<path d="M8 2v4" />
+				<path d="M16 2v4" />
+				<path d="M2 10h20" />
+			</svg>
+			Jul 26, 2019
+		</div>
+	</div>
+</article>
+</div>
+               <div class="card-list">
+	<article class="card">
+	<figure class="card-image">
+		<img src="assets/img/Data Science.jpg" alt="An orange painted blue, cut in half laying on a blue background" />
+	</figure>
+	<div class="card-header">
+		<a href="#">Population Trend in Kenya</a>
+		<button class="icon-button">
+         <a href="#" class="external-link">
+            <i class="ri-arrow-right-up-line"></i>
+         </a>
+
+		</button>
+	</div>
+	<div class="card-footer">
+		<div class="card-meta card-meta--views">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" id="EyeOpen">
+				<path d="M21.257 10.962c.474.62.474 1.457 0 2.076C19.764 14.987 16.182 19 12 19c-4.182 0-7.764-4.013-9.257-5.962a1.692 1.692 0 0 1 0-2.076C4.236 9.013 7.818 5 12 5c4.182 0 7.764 4.013 9.257 5.962z" />
+				<circle cx="12" cy="12" r="3" />
+			</svg>
+         2,456
+		</div>
+      
+		<div class="card-meta card-meta--date">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" id="Calendar">
+				<rect x="2" y="4" width="20" height="18" rx="4" />
+				<path d="M8 2v4" />
+				<path d="M16 2v4" />
+				<path d="M2 10h20" />
+			</svg>
+			Jul 26, 2019
+		</div>
+	</div>
+</article>
+</div>
+               <div class="card-list">
+	<article class="card">
+	<figure class="card-image">
+		<img src="assets/img/esoko.png" alt="An orange painted blue, cut in half laying on a blue background" />
+	</figure>
+	<div class="card-header">
+		<a href="#">Population Trend in Kenya</a>
+		<button class="icon-button">
+         <a href="#" class="external-link">
+            <i class="ri-arrow-right-up-line"></i>
+         </a>
+
+		</button>
+	</div>
+	<div class="card-footer">
+		<div class="card-meta card-meta--views">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" id="EyeOpen">
+				<path d="M21.257 10.962c.474.62.474 1.457 0 2.076C19.764 14.987 16.182 19 12 19c-4.182 0-7.764-4.013-9.257-5.962a1.692 1.692 0 0 1 0-2.076C4.236 9.013 7.818 5 12 5c4.182 0 7.764 4.013 9.257 5.962z" />
+				<circle cx="12" cy="12" r="3" />
+			</svg>
+         2,456
+		</div>
+      
+		<div class="card-meta card-meta--date">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" display="block" id="Calendar">
+				<rect x="2" y="4" width="20" height="18" rx="4" />
+				<path d="M8 2v4" />
+				<path d="M16 2v4" />
+				<path d="M2 10h20" />
+			</svg>
+			Jul 26, 2019
+		</div>
+	</div>
+</article>
+</div>
+
+
+               
+            </div>
+            </div>
+         </section> -->
+
+         <!--==================== CONTACT ====================-->
+         <section class="contact section" id="contact">
+            <div class="close__button" id="close-button"><i class="ri-close-line"></i></div>
+            <div class="contact__container grid">
+               <div class="contact__data" id="contact-data">
+                  <h2 class="section__title-2">
+                     <span>Contact Me.</span>
+                  </h2>
+
+                  <p class="contact__description-1">
+                     I will read all emails. Send me any 
+                     message you want and I'll get back to you.
+                  </p>
+
+                  <p class="contact__description-2">
+                     I need your <b>Name</b> and <b>Email Address</b>, but 
+                     you won't receive anything other than your reply.
+                  </p>
+
+                  <div class="geometric-box"></div>
+               </div>
+
+               <div class="contact__mail" id="contact-mail">
+                  <h2 class="contact__title">
+                     Send Me A Message
+                  </h2>
+
+                  <form action="" class="contact__form" id="contact-form">
+                     <div class="contact__group">
+                        <div class="contact__box">
+                           <input type="text" name="user_name" class="contact__input" id="name" required placeholder="First Name">
+                           <label for="name" class="contact__label">First Name</label>
+                        </div>
+
+                        <div class="contact__box">
+                           <input type="email" name="user_email" class="contact__input" id="email" required placeholder="Email Address">
+                           <label for="email" class="contact__label">Email Address</label>
+                        </div>
+                     </div>
+
+                     <div class="contact__box">
+                        <input type="text" name="user_subject" class="contact__input" id="subject" required placeholder="Subject">
+                        <label for="subject" class="contact__label">Subject</label>
+                     </div>
+
+                     <div class="contact__box contact__area">
+                        <textarea name="user_message" id="message" class="contact__input" required placeholder="Message"></textarea>
+                        <label for="message" class="contact__label">Message</label>
+                     </div>
+
+                     <p class="contact__message" id="contact-message"></p>
+
+                     <button type="submit" class="contact__button button">
+                        <i class="ri-send-plane-line"></i> Send Message
+                     </button>
+                  </form>
+               </div>
+            </div>
+         </section>
+      </main>
+
+      <!--==================== FOOTER ====================-->
+      <!-- <footer class="footer">
+         <div class="footer__container container grid">
+            <ul class="footer__links">
+               <li>
+                  <a href="#about" class="footer__link">About</a>
+               </li>
+               <li>
+                  <a href="#services" class="footer__link">Services</a>
+               </li>
+               <li>
+                  <a href="#projects" class="footer__link">Projects</a>
+               </li>
+            </ul>
+
+            <span class="footer__copy">
+               &#169; 2025 Ken Mwiti. All Rights Reserved. Portfolio template By 
+               <a href="https://github.com/bedimcode/responsive-portfolio-website-rian" target="_blank"><b>Bedimcode.</b></a>
+            </span>
+         </div>
+      </footer> -->
+
+      <!--========== SCROLL UP ==========-->
+      <a href="#" class="scrollup" id="scroll-up">
+         <i class="ri-arrow-up-s-line"></i>
+      </a>
+
+      
+      
+      <!--=============== EMAIL JS ===============-->
+      <script type="text/javascript"
+         src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+      </script>
+
+      <!--=============== MAIN JS ===============-->
+      <script src="assets/js/main.js"></script>
+      
+      <!--=============== Letterize JS ===============-->
+      <script src="https://cdn.jsdelivr.net/npm/letterizejs@2.0.1/lib/letterize.min.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+      <script>
+      // Initialize Letterize
+         const animatedText = new Letterize({
+            targets: "#animated-text", // Target the text by its ID or class
+         });
+
+         // Add mouseover event listener to each letter element
+         animatedText.listAll.forEach((letter) => {
+               letter.style.display = "inline-block"; // Make each letter an inline-block element to enable transforms
+               letter.style.position = "relative"; // Ensure relative positioning for proper transform effects
+            
+               letter.addEventListener("mouseover", function (e) {
+                  anime({
+                        targets: e.target, // Animate the target (letter)
+                        duration: 300,
+                        translateX: anime.random(-5, 5), // Move the letter left or right randomly
+                        translateY: anime.random(-5, 5), // Move the letter up or down randomly
+                        rotate: anime.random(-5, 5), // Rotate the letter randomly
+                        easing: "easeInOutQuad",
+            });
+            });
+            });
+      </script>
+
+      <!--=============== Swiper JS ===============-->
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      
+      
+      <!--=============== Vanta JS ===============-->
+      <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.birds.min.js"></script>
+   <script>
+   VANTA.BIRDS({
+   el: "#vanta-birds",
+   mouseControls: true,
+   touchControls: true,
+   gyroControls: false,
+   minHeight: 200.00,
+   minWidth: 200.00,
+   scale: 1.00,
+   scaleMobile: 1.00,
+   backgroundColor: 0xffffff,
+   color1: 0xb3abab,
+   color2: 0x303941,
+   birdSize: 1.30,
+   wingSpan: 25.00,
+   speedLimit: 4.00,
+   quantity: 2.00,
+   backgroundAlpha: 0.00
+   })
+   </script> -->
+
+   <!--=============== Typed JS ===============-->
+   <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+   <script>
+      var typed = new Typed('.auto-type', {
+        strings: ['Scientist', 'Analyst', 'Engineer'],
+        typeSpeed: 100,
+        backSpeed: 100,
+        backDelay: 2000,
+        loop: true
+   });
+    </script>
+
+
+
+   </body>
+</html>
